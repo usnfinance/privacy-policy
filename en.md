@@ -1,7 +1,7 @@
 # Privacy Policy — USN Finance
 
 **Effective date:** 07/11/2026  
-**Last updated:** 06/11/2026
+**Last updated:** 27/11/2026
 
 ## 1. Who we are
 
@@ -29,7 +29,7 @@ The App is intended for adults (18+) for personal and family financial tracking.
 - **Nickname** — set once at registration, one per account; displayed in accounting groups;
 - **Interface language** — your preference settings.
 
-If you sign in with Google, Google sends the sign-in service (Supabase) your email address, a technical Google account identifier, and the name and profile photo link from your Google account. We use the email address for your account. You choose the nickname yourself. Your financial data is not sent to Google.
+If you sign in with Google, Google sends the sign-in service (Supabase) your email address, a technical Google account identifier, and the name and profile photo link from your Google account. The sign-in service stores this name and photo link in your sign-in record; the App does not display or use them. We use the email address for your account. You choose the nickname yourself. Your accounting data is not sent to Google when you sign in with Google.
 
 ### 3.2. Financial and accounting data
 
@@ -137,7 +137,8 @@ AI Tokens balance may also be granted **as a promo or administratively** (for ex
 When you purchase a subscription or **AI Tokens**:
 
 - payment is processed through **Google Play**;
-- we receive subscription/purchase status via **RevenueCat** (user profile identifier, product, validity period, transaction details; AI Tokens balance is updated on our server).
+- we receive subscription/purchase status via **RevenueCat** (user profile identifier, product, validity period, transaction details; AI Tokens balance is updated on our server);
+- before you sign in, the RevenueCat SDK creates an **anonymous identifier** on your device and sends it to RevenueCat together with basic device information (OS version, app version, and similar technical data), so that purchases can later be linked to your account and validated.
 
 Payment card data is processed by Google Play, not by us.
 
