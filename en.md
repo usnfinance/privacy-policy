@@ -1,7 +1,7 @@
 # Privacy Policy — USN Finance
 
-**Effective date:** 07/11/2026  
-**Last updated:** 27/11/2026
+**Effective date:** 11/07/2026  
+**Last updated:** 28/11/2026
 
 ## 1. Who we are
 
@@ -9,9 +9,9 @@ Operator of the **USN Finance** mobile application (the “App”, “we”, “
 
 The App is available on [Google Play](https://play.google.com/store/apps/details?id=com.usn.finance) (package ID `com.usn.finance`).
 
-The current version of this Policy is always available at: [https://usnfinance.github.io/privacy-policy/en.html](https://usnfinance.github.io/privacy-policy/en.html)
+The current version of this Policy is always available at: [https://usnfinance.com/privacy-policy/en.html](https://usnfinance.com/privacy-policy/en.html)
 
-Other languages: [Українська](https://usnfinance.github.io/privacy-policy/ua.html) · [Русский](https://usnfinance.github.io/privacy-policy/ru.html)
+Other languages: [Українська](https://usnfinance.com/privacy-policy/ua.html) · [Русский](https://usnfinance.com/privacy-policy/ru.html)
 
 ## 2. Overview
 
@@ -19,7 +19,7 @@ This Policy explains what personal and account-related data we collect, how we u
 
 By using the App, you agree to this Policy. If you do not agree, please do not use the App.
 
-The App is intended for adults (18+) for personal and family financial tracking. We do not knowingly collect data from children under 13.
+The App is intended for adults (18+) for personal and family financial tracking. We do not knowingly collect personal data from anyone under 18. If you believe a person under 18 has created an account, contact us at usnfinance@gmail.com and we will delete it.
 
 ## 3. Data we process
 
@@ -41,7 +41,7 @@ If you sign in with Google, Google sends the sign-in service (Supabase) your ema
 ### 3.3. Cryptographic data
 
 - public keys and encrypted private keys (for shared group access);
-- on your device in secure storage: session tokens, master key, group keys.
+- on your device in secure storage: master key and group keys; session tokens are kept in the app’s regular local storage.
 
 The **secret phrase** you create when setting up a group is **not sent to our server**. It is used only on your device to derive encryption keys.
 
@@ -193,7 +193,7 @@ We share the data in the table only to run the App: sign-in, storing your record
 
 Server data is hosted on **Supabase** (region: **Central Europe — Zurich, Switzerland**, `eu-central-2`).
 
-Encryption keys and session data are stored locally on your device in the OS secure storage (Android Keystore / iOS Keychain).
+Decrypted encryption keys are kept only on your device: they are encrypted with a key held in Android Keystore and stored in the app’s private storage. The server holds only encrypted copies, which can be unlocked with your secret phrase. Your sign-in session is stored separately in the app’s regular local storage, not in the Keystore.
 
 ## 7. Security
 
@@ -241,6 +241,7 @@ Residents of the EU and other jurisdictions with applicable law may lodge a comp
 | **Internet** | sync, authentication, services |
 | **Camera** | document photos, QR/barcode scan for document URL |
 | **Gallery / photos** | pick a document image (only when you choose to) |
+| **Biometrics / screen lock** | optional app unlock with fingerprint, face, or your device’s screen lock (PIN, pattern, or password); this data is checked by the operating system and never reaches the App or our server |
 
 Permissions are requested when you use the related feature.
 
