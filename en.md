@@ -193,7 +193,7 @@ We share the data in the table only to run the App: sign-in, storing your record
 
 ## 6. Where data is stored
 
-Server data is hosted on **Supabase** (region: **Central Europe — Zurich, Switzerland**, `eu-central-2`).
+Server data is hosted on **Supabase** (region: **Central Europe — Zurich, Switzerland**, `eu-central-2`). The expense recognition function runs in the same region.
 
 Some data is also sent to providers in the United States: **OpenAI** (the photo, text, and category names when you start recognition; standard contractual clauses in OpenAI’s data processing terms), **RevenueCat** (purchase status and technical device data; standard contractual clauses in RevenueCat’s data processing terms), and **Google** (the email and account identifier for Google sign-in, and payments through Google Play; Google LLC participates in the EU–US Data Privacy Framework). You can email us for more detail about these safeguards.
 
