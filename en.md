@@ -43,7 +43,7 @@ If you sign in with Google, Google sends the sign-in service (Supabase) your ema
 - public keys and encrypted private keys (for shared group access);
 - on your device in secure storage: master key and group keys; session tokens are kept in the app’s regular local storage.
 
-The **secret phrase** you create when setting up a group is **not sent to our server**. It is used only on your device to derive encryption keys.
+The **secret word** you set at registration (one for your whole profile) is **not sent to our server**. It is used only on your device to derive encryption keys.
 
 ### 3.4. Expense recognition (only when you request it)
 
@@ -56,6 +56,8 @@ At your request, the App may process:
 This data is sent to our server (Supabase Edge Function) and then to **OpenAI** for automated recognition. Processing happens **within a single request**; the result is returned to the App.
 
 Document content (image or text) is **not stored in our database**. We do **not** keep a recognition log. Processing by OpenAI is governed by [their privacy policy](https://openai.com/policies/privacy-policy).
+
+OpenAI may keep the photo or text for up to 30 days to detect abuse.
 
 When **AI Tokens** are charged for using a feature (if enabled), we may store **operational data only** in the database: AI Tokens charged, **OpenAI API request** token count (a technical metric, not your AI Tokens balance), profile and group identifiers — **not** document content.
 
@@ -109,11 +111,11 @@ After a member deletes their account, their chosen **nickname is replaced** with
 
 #### Encryption key and read-only mode
 
-Editing sensitive fields (notes, object names, currency fields, etc.) requires the **group encryption key** on your device, obtained via your **secret phrase** or recovered from secure device storage.
+Editing sensitive fields (notes, object names, currency fields, etc.) requires the **group encryption key** on your device, obtained via your **secret word** or recovered from secure device storage.
 
-If the key is unavailable (for example, you signed in on a new device without entering your secret phrase), encrypted fields are shown **undecrypted** (as stored on the server), including **account and category names** in the object tree, **transaction notes**, and **currency reference fields** (name, code, symbol). Amounts, dates, and operation types (by category code) remain readable; in the transaction feed, the currency symbol may show as “#” without the key.
+If the key is unavailable (for example, you signed in on a new device without entering your secret word), encrypted fields are shown **undecrypted** (as stored on the server), including **account and category names** in the object tree, **transaction notes**, and **currency reference fields** (name, code, symbol). Amounts, dates, and operation types (by category code) remain readable; in the transaction feed, the currency symbol may show as “#” without the key.
 
-You **cannot** add, edit, or delete transactions until the key is restored (by entering your secret phrase or recovering from secure device storage, if available).
+You **cannot** add, edit, or delete transactions until the key is restored (by entering your secret word or recovering from secure device storage, if available).
 
 When inviting a member, the owner shares an encrypted group key tied to the invitee’s public key.
 
@@ -174,7 +176,7 @@ We do **not** use third-party advertising or analytics SDKs (Firebase Analytics,
 - data export;
 - user support and legal compliance.
 
-**Legal bases (GDPR):** contract performance (providing the service); consent (camera, gallery, expense recognition); legitimate interest (account security; keeping entries in other users’ groups so their financial records stay complete).
+**Legal bases (GDPR):** contract performance (providing the app, and sending the document and category names when you start expense recognition, because the feature cannot work without that); legitimate interest (account security; keeping entries in other users’ groups so their records stay complete; incidental details of other people on a document you submit, such as a cashier’s name or part of a card number, used only to extract the expense and not stored by us).
 
 ## 5. Who we share data with
 
@@ -193,7 +195,9 @@ We share the data in the table only to run the App: sign-in, storing your record
 
 Server data is hosted on **Supabase** (region: **Central Europe — Zurich, Switzerland**, `eu-central-2`).
 
-Decrypted encryption keys are kept only on your device: they are encrypted with a key held in Android Keystore and stored in the app’s private storage. The server holds only encrypted copies, which can be unlocked with your secret phrase. Your sign-in session is stored separately in the app’s regular local storage, not in the Keystore.
+Some data is also sent to providers in the United States: **OpenAI** (the photo, text, and category names when you start recognition; standard contractual clauses in OpenAI’s data processing terms), **RevenueCat** (purchase status and technical device data; standard contractual clauses in RevenueCat’s data processing terms), and **Google** (the email and account identifier for Google sign-in, and payments through Google Play; Google LLC participates in the EU–US Data Privacy Framework). You can email us for more detail about these safeguards.
+
+Decrypted encryption keys are kept only on your device: they are encrypted with a key held in Android Keystore and stored in the app’s private storage. The server holds only encrypted copies, which can be unlocked with your secret word. Your sign-in session is stored separately in the app’s regular local storage, not in the Keystore.
 
 ## 7. Security
 
