@@ -1,7 +1,7 @@
 # Privacy Policy — USN Finance
 
 **Effective date:** 11/07/2026  
-**Last updated:** 19/12/2026
+**Last updated:** 24/12/2026
 
 ## 1. Who we are
 
@@ -161,7 +161,7 @@ The export’s `users` block includes only **profile identifier** (`user_id`) an
 - network requests to our backend (Supabase);
 - session tokens to keep you signed in;
 - profile and group identifiers on the server;
-- **device region** — when a group is created, the App sends the device region code to the server, for example `UZ`. This code is used to choose the group's starting currency. GPS and precise location are not used. The country code is not stored separately in the profile.
+- **device region** — when a group is created, the App sends a country code to the server, for example `UZ`. On Android it is taken from the SIM card country or, if that is unavailable, from the language and region settings; on other platforms it is taken from the device settings. The phone number and other SIM card data are not read for this purpose. This code is used to choose the group's starting currency. GPS and precise location are not used. The country code is not stored separately in the profile.
 
 We do **not** use third-party advertising or analytics SDKs (Firebase Analytics, Crashlytics, etc.) to track your behavior.
 

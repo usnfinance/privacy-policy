@@ -18,4 +18,4 @@ Email: [usnfinance@gmail.com](mailto:usnfinance@gmail.com)
 
 ---
 
-**Останнє оновлення / Последнее обновление / Last updated:** 19.12.2026
+**Останнє оновлення / Последнее обновление / Last updated:** 24.12.2026
