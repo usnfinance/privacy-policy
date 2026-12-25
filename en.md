@@ -1,7 +1,7 @@
 # Privacy Policy — USN Finance
 
 **Effective date:** 11/07/2026  
-**Last updated:** 24/12/2026
+**Last updated:** 25/12/2026
 
 ## 1. Who we are
 
@@ -19,7 +19,7 @@ This Policy explains what personal and account-related data we collect, how we u
 
 By using the App, you agree to this Policy. If you do not agree, please do not use the App.
 
-The App is intended for adults (18+) for personal and family financial tracking. We do not knowingly collect personal data from anyone under 18. If you believe a person under 18 has created an account, contact us at usnfinance@gmail.com and we will delete it.
+The App is intended for adults (18+) for personal and family financial tracking. We do not knowingly collect personal data from anyone under 18. If you believe a person under 18 has created an account, contact us at support@usnfinance.com and we will delete it.
 
 ## 3. Data we process
 
@@ -236,7 +236,7 @@ You may:
 - revoke camera/gallery permission in device settings;
 - cancel your subscription in **Google Play**.
 
-For access, correction, deletion, or restriction requests, contact: **[usnfinance@gmail.com]**.
+For access, correction, deletion, or restriction requests, contact: **[support@usnfinance.com]**.
 
 Residents of the EU and other jurisdictions with applicable law may lodge a complaint with their supervisory authority.
 
@@ -263,4 +263,4 @@ We may update this Policy. The last updated date is at the top. We may notify yo
 
 **FOP Nynko Serhii Fedorovych**  
 Registered address: 17d Chervonoi Kalyny St., apt. 60, Kyiv, 02225, Ukraine  
-Email: **usnfinance@gmail.com**
+Email: **support@usnfinance.com**
